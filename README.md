@@ -1,4 +1,4 @@
-<h1> Hi <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="40px" height="40px">, I am <a href="https://github.com/sazzad1779">Md. Sazzad Hossain</a> <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30px"> </h1>
+<h1> Hi <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="40px" height="40px">, I am <a href="https://github.com/sazzad1779-dev">Md. Sazzad Hossain</a> <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30px"> </h1>
 <span>
 <img src="https://media.giphy.com/media/hS3IR40sIwRl6zUyrQ/giphy.gif" width="20" height="20" align="left" >
 <img src="https://media.giphy.com/media/hS3IR40sIwRl6zUyrQ/giphy.gif" width="20" height="20" align="right" >
@@ -9,18 +9,18 @@
 
 <h6 align="center">Passionate AI & ML Engineer specializing in Machine Learning, Python Development, LLMs, and Generative AI. I explore RAG systems, AI Agents, and cutting-edge AI solutions to build real-world applications that push the boundaries of innovation.</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sazzad1779&label=Profile%20views&color=0e75b6&style=flat" alt="sazzad1779" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=sazzad1779-dev&label=Profile%20views&color=0e75b6&style=flat" alt="sazzad1779-dev" /> </p>
 
 
 > ### 🔥 About Me  
-> - 🔭 I’m currently working on **[Fattah_SLM](https://github.com/sazzad1779/Fattah_SLM)** – an exciting project in the AI space.  
+> - 🔭 I’m currently working on **[Fattah_SLM](https://github.com/sazzad1779-dev/Fattah_SLM)** – an exciting project in the AI space.  
 > - 🌱 Currently exploring **Ray** and **vLLM** for optimized model inference.  
 > - 👯 Looking to collaborate on **Efficient LLM Inference & AI Optimization**.  
 > - 👨‍💻 Check out all my projects at **[My Portfolio](https://sazzad1779.vercel.app/)**.  
 > - 📝 I regularly share insights on **Machine Learning**, and **Large Language Models** on **[Medium](https://medium.com/@sazzad1779)**.  
 > - 💬 Ask me anything about **Generative AI, LLMs, and AI Agents**!  
 > - 📫 Reach me at **sazzad1779@gmail.com** or via WhatsApp **+8801971-512153**.  
-> - 📄 Learn more about my experiences in my **[Resume](https://github.com/sazzad1779/Portfoliov2/blob/main/public/files/sazzad's%20resume.pdf)**.  
+> - 📄 Learn more about my experiences in my **[Resume](https://github.com/sazzad1779-dev/Portfoliov2/blob/main/public/files/sazzad's%20resume.pdf)**.  
 > - ⚡ Fun fact: **I balance responsibility with a good sense of humor!** 😄  
 
 
@@ -135,7 +135,7 @@
 <br>
 <h3 align="left">Github Stats:</h3>
 <p align="left"> 
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=sazzad1779&show_icons=true&locale=en&size_weight=0.5&count_weight=0.5" alt="sazzad1779 Top Languages" /> <img src="https://github-readme-stats.vercel.app/api?username=sazzad1779&show_icons=true&locale=en&rank_icon=github" alt="sazzad1779 GitHub Stats"  /> <br> 
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=sazzad1779-dev&show_icons=true&locale=en&size_weight=0.5&count_weight=0.5" alt="sazzad1779-dev Top Languages" /> <img src="https://github-readme-stats.vercel.app/api?username=sazzad1779-dev&show_icons=true&locale=en&rank_icon=github" alt="sazzad1779-dev GitHub Stats"  /> <br> 
 </p>
 <p align="left"> 
-<a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sazzad1779" alt="sazzad1779" /></a> </p>
+<a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sazzad1779-dev" alt="sazzad1779-dev" /></a> </p>
