@@ -126,8 +126,10 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sazzad1779-dev&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sazzad1779-dev&theme=radical" alt="GitHub Streak" />
 </div>
+
+![GitHub Streak](https://gi[](url)thub-readme-streak-stats.herokuapp.com/?user=sazzad1779-dev&theme=radical)
 
 <div align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=sazzad1779-dev&theme=darkhub&no-frame=true&margin-w=15&margin-h=15&column=7" alt="GitHub Trophies" />
