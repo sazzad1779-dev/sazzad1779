@@ -16,11 +16,11 @@ Passionate AI & ML Engineer | Exploring LLMs, RAG Systems, AI Agents & Real-Worl
 ---
 
 ## 🔥 About Me
-- 🔭 Currently working on **[Fattah_SLM](https://github.com/sazzad1779-dev/Fattah_SLM)** – an exciting AI project.  
-- 🌱 Exploring **Ray** and **vLLM** for optimized model inference.  
+- 🔭 Currently working on **[Fattah_SLM](https://github.com/sazzad1779-dev/Fattah_SLM)** – an AI project for real-world solutions.  
+- 🌱 Exploring **Ray** and **vLLM** for optimized LLM inference.  
 - 👯 Collaborating on **Efficient LLM Inference & AI Optimization**.  
-- 👨‍💻 Check out all my projects: **[Portfolio](https://sazzad1779.vercel.app/)**.  
-- 📝 Sharing insights on **Machine Learning** and **LLMs** on **[Medium](https://medium.com/@sazzad1779)**.  
+- 👨‍💻 Check out my projects: **[Portfolio](https://sazzad1779.vercel.app/)**.  
+- 📝 Writing about **Machine Learning, LLMs, AI Agents** on **[Medium](https://medium.com/@sazzad1779)**.  
 - 💬 Ask me anything about **Generative AI, LLMs, AI Agents**.  
 - 📫 Reach me: **sazzad1779@gmail.com** | WhatsApp: **+8801971-512153**  
 - 📄 Resume: **[View PDF](https://github.com/sazzad1779-dev/Portfoliov2/blob/main/public/files/sazzad's%20resume.pdf)**  
@@ -76,11 +76,38 @@ Passionate AI & ML Engineer | Exploring LLMs, RAG Systems, AI Agents & Real-Worl
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Stats & Activity
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sazzad1779-dev&show_icons=true&locale=en&size_weight=0.5&count_weight=0.5" alt="Top Languages" />
-  <img src="https://github-readme-stats.vercel.app/api?username=sazzad1779-dev&show_icons=true&locale=en" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sazzad1779-dev&show_icons=true&count_private=true&theme=radical" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sazzad1779-dev&layout=compact&theme=radical" alt="Top Languages" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sazzad1779-dev&theme=radical" alt="Streak Stats" />
 </p>
-<p align="left">
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sazzad1779-dev" alt="Trophies" /></a>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.cyclic.app/graph?username=sazzad1779-dev&theme=react-dark&hide_border=true" alt="Contribution Graph" />
 </p>
+
+---
+
+## 🏆 Featured Projects
+| Project | Description | Tech |
+|--------|-------------|------|
+| [Fattah_SLM](https://github.com/sazzad1779-dev/Fattah_SLM) | AI project for real-world applications | Python, PyTorch, LLMs |
+| [Portfolio](https://sazzad1779.vercel.app/) | Personal portfolio website | React, TailwindCSS |
+| [Another Project] | Brief description | Tech stack |
+
+---
+
+## 🏅 Badges
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge)
+![AI Enthusiast](https://img.shields.io/badge/AI-Enthusiast-blue?style=for-the-badge)
+
+---
+
+## ⚡ Fun Stats
+- 🏆 Open-Source Contributions: `100+` commits across `20+` repos  
+- ⚡ Total Projects: `30+`  
+- 📂 ML Experiments: `50+ notebooks`  
+- 🎯 Hackathons: `Participated in 5+`  
