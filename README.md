@@ -1,113 +1,160 @@
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="40px">, I'm <a href="https://github.com/sazzad1779-dev">Md. Sazzad Hossain</a> <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif" width="30px"></h1>
+# 👋 Hello, I'm Md. Sazzad Hossain
 
-<p align="center">
-<img src="https://media.giphy.com/media/hS3IR40sIwRl6zUyrQ/giphy.gif" width="25" height="25" align="left">
-<img src="https://media.giphy.com/media/hS3IR40sIwRl6zUyrQ/giphy.gif" width="25" height="25" align="right">
-</p>
+<div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=30&color=C3CF62&center=true&width=1000&height=60&lines=Machine+Learning+Developer;Python+Developer;LLM+Practitioner;Generative+AI+Enthusiast;RAG+and+AI+Agent+Developer)]()
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=AI+%26+Machine+Learning+Engineer;LLM+%26+RAG+Systems+Expert;Generative+AI+Practitioner;Python+Developer;AI+Agent+Developer)](https://git.io/typing-svg)
 
-<h4 align="center">
-Passionate AI & ML Engineer | Exploring LLMs, RAG Systems, AI Agents & Real-World AI Solutions
-</h4>
+</div>
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=sazzad1779-dev&label=Profile%20views&color=0e75b6&style=flat" alt="sazzad1779-dev" /> </p>
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=sazzad1779-dev&label=Profile%20views&color=00d9ff&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/sazzad1779-dev?label=Followers&style=for-the-badge&color=00d9ff" alt="Followers" />
+</div>
 
 ---
 
-## 🔥 About Me
-- 🔭 Currently working on **[Fattah_SLM](https://github.com/sazzad1779-dev/Fattah_SLM)** – an AI project for real-world solutions.  
-- 🌱 Exploring **Ray** and **vLLM** for optimized LLM inference.  
-- 👯 Collaborating on **Efficient LLM Inference & AI Optimization**.  
-- 👨‍💻 Check out my projects: **[Portfolio](https://sazzad1779.vercel.app/)**.  
-- 📝 Writing about **Machine Learning, LLMs, AI Agents** on **[Medium](https://medium.com/@sazzad1779)**.  
-- 💬 Ask me anything about **Generative AI, LLMs, AI Agents**.  
-- 📫 Reach me: **sazzad1779@gmail.com** | WhatsApp: **+8801971-512153**  
-- 📄 Resume: **[View PDF](https://github.com/sazzad1779-dev/Portfoliov2/blob/main/public/files/sazzad's%20resume.pdf)**  
-- ⚡ Fun fact: I balance responsibility with a good sense of humor! 😄  
+## 🚀 About Me
+
+> *Passionate AI & ML Engineer specializing in Large Language Models, RAG Systems, and Production-Ready AI Solutions*
+
+- 🔬 **Current Focus**: Building **[Fattah_SLM](https://github.com/sazzad1779-dev/Fattah_SLM)** - Advanced Small Language Model
+- 🧠 **Research Areas**: LLM Inference Optimization, RAG Architecture, AI Agent Development
+- 🛠 **Exploring**: Ray Framework, vLLM for High-Performance Model Serving
+- 🤝 **Open to Collaborate**: Efficient LLM Inference, AI System Optimization, Production ML
+- 📝 **Technical Writer**: Sharing insights on AI/ML at **[Medium](https://medium.com/@sazzad1779)**
+- 🌐 **Portfolio**: **[sazzad1779.vercel.app](https://sazzad1779.vercel.app/)**
+
+### 📞 Let's Connect
+- 📧 **Email**: sazzad1779@gmail.com
+- 📱 **WhatsApp**: +880 1971-512153
+- 📄 **Resume**: [View PDF](https://github.com/sazzad1779-dev/Portfoliov2/blob/main/public/files/sazzad's%20resume.pdf)
 
 ---
 
-## 📝 Blog Posts
+## 💼 Technical Expertise
 
-### LLM Blogs
-- [All-about-llm-inference-for-production-grade-applications-part:1](https://medium.com/@sazzad1779/all-about-llm-inference-for-production-grade-applications-part-1-d420c89c6ba8)  
-- [Reducing Latency in LLM-Based Applications with Caching](https://medium.com/@sazzad1779/reducing-latency-in-llm-based-applications-with-caching-a-guide-for-production-level-deployment-97fdb41765c1)  
+<table>
+<tr>
+<td valign="top" width="33%">
 
-### Machine Learning Blogs
-- [Deep Dive into Data Preprocessing in Machine Learning](https://medium.com/@sazzad1779/deep-dive-into-data-preprocessing-in-machine-learning-30706d682a8a)  
-- [Boosting Techniques: Working Principles and Algorithms](https://medium.com/@sazzad1779/boosting-techniques-working-principles-and-algorithms-8a8ddf7c9d7a)  
-- [Evaluation Metrics in Machine Learning: An In-Depth Guide](https://medium.com/@sazzad1779/in-depth-guide-to-evaluation-metrics-in-machine-learning-2a66892d717a)  
+### 🤖 AI/ML Technologies
+- **LLMs**: GPT, BERT, T5, LLaMA
+- **Frameworks**: PyTorch, TensorFlow, Hugging Face
+- **RAG Systems**: Vector DBs, Embeddings
+- **AI Agents**: LangChain, AutoGen
+- **Model Optimization**: Quantization, Pruning
 
----
+</td>
+<td valign="top" width="33%">
 
-## 🛠 Languages & Tools
+### 🐍 Development Stack
+- **Languages**: Python, C/C++
+- **ML Libraries**: Scikit-learn, Pandas, NumPy
+- **Computer Vision**: OpenCV, PIL
+- **Data Viz**: Matplotlib, Seaborn, Plotly
+- **APIs**: FastAPI, Flask, REST
 
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="50" height="50"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="50" height="50"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="50" height="50"/>
-  <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="PyTorch" width="50" height="50"/>
-  <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="TensorFlow" width="50" height="50"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="Scikit-Learn" width="50" height="50"/>
-  <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="OpenCV" width="50" height="50"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="Pandas" width="50" height="50"/>
-  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="Seaborn" width="50" height="50"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/kaggle/kaggle-original-wordmark.svg" alt="Kaggle" width="50" height="50"/>
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="50" height="50"/>
-  <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="Kafka" width="50" height="50"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="50" height="50"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="50" height="50"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="50" height="50"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="50" height="50"/>
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="50" height="50"/>
-</p>
+</td>
+<td valign="top" width="34%">
 
----
+### ☁️ Infrastructure & Tools
+- **MLOps**: Docker, MLflow, DVC
+- **Cloud**: AWS, GCP (AI/ML Services)
+- **Databases**: MySQL, PostgreSQL, Vector DBs
+- **Monitoring**: Ray, vLLM, TensorBoard
+- **Version Control**: Git, GitHub Actions
 
-## 📬 Connect with Me
-<p align="left">
-  <a href="https://linkedin.com/in/sazzad1779" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" width="40" height="40"/></a>
-  <a href="https://stackoverflow.com/users/17475579/sazzad1779" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="StackOverflow" width="40" height="40"/></a>
-  <a href="https://fb.com/sazzad1779" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Facebook" width="40" height="40"/></a>
-  <a href="https://medium.com/@sazzad1779" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="Medium" width="40" height="40"/></a>
-  <a href="https://dev.to/sazzad1779" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="Dev.to" width="40" height="40"/></a>
-</p>
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 GitHub Stats & Activity
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=sazzad1779-dev&show_icons=true&count_private=true&theme=radical" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sazzad1779-dev&layout=compact&theme=radical" alt="Top Languages" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sazzad1779-dev&theme=radical" alt="Streak Stats" />
-</p>
+## 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.cyclic.app/graph?username=sazzad1779-dev&theme=react-dark&hide_border=true" alt="Contribution Graph" />
-</p>
+<div align="center">
 
----
-
-## 🏆 Featured Projects
-| Project | Description | Tech |
-|--------|-------------|------|
-| [Fattah_SLM](https://github.com/sazzad1779-dev/Fattah_SLM) | AI project for real-world applications | Python, PyTorch, LLMs |
-| [Portfolio](https://sazzad1779.vercel.app/) | Personal portfolio website | React, TailwindCSS |
-| [Another Project] | Brief description | Tech stack |
-
----
-
-## 🏅 Badges
+### Languages & Frameworks
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+### AI/ML & Deep Learning
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge)
-![AI Enthusiast](https://img.shields.io/badge/AI-Enthusiast-blue?style=for-the-badge)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white)
+
+### Tools & Platforms
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+</div>
 
 ---
 
-## ⚡ Fun Stats
-- 🏆 Open-Source Contributions: `100+` commits across `20+` repos  
-- ⚡ Total Projects: `30+`  
-- 📂 ML Experiments: `50+ notebooks`  
-- 🎯 Hackathons: `Participated in 5+`  
+## 📚 Featured Blog Posts
+
+### 🧠 LLM & AI Articles
+- 📖 [**LLM Inference for Production Applications - Part 1**](https://medium.com/@sazzad1779/all-about-llm-inference-for-production-grade-applications-part-1-d420c89c6ba8)
+  > *Deep dive into optimizing LLM inference for production environments*
+
+- 🚀 [**Reducing Latency in LLM Applications with Caching**](https://medium.com/@sazzad1779/reducing-latency-in-llm-based-applications-with-caching-a-guide-for-production-level-deployment-97fdb41765c1)
+  > *Production-level strategies for LLM application optimization*
+
+### 🔬 Machine Learning Deep Dives
+- 🛠 [**Data Preprocessing in Machine Learning**](https://medium.com/@sazzad1779/deep-dive-into-data-preprocessing-in-machine-learning-30706d682a8a)
+  > *Comprehensive guide to data preprocessing techniques*
+
+- 📊 [**Boosting Techniques: Principles & Algorithms**](https://medium.com/@sazzad1779/boosting-techniques-working-principles-and-algorithms-8a8ddf7c9d7a)
+  > *Understanding ensemble methods and boosting algorithms*
+
+- 📈 [**ML Evaluation Metrics: Complete Guide**](https://medium.com/@sazzad1779/in-depth-guide-to-evaluation-metrics-in-machine-learning-2a66892d717a)
+  > *In-depth analysis of machine learning evaluation metrics*
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sazzad1779-dev&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sazzad1779-dev&layout=compact&langs_count=8&theme=tokyonight"/>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sazzad1779-dev&theme=tokyonight" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=sazzad1779-dev&theme=darkhub&no-frame=true&margin-w=15&margin-h=15&column=7" alt="GitHub Trophies" />
+</div>
+
+---
+
+## 🤝 Let's Connect & Collaborate
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sazzad1779)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@sazzad1779)
+[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/17475579/sazzad1779)
+[![Dev.to](https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/sazzad1779)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://fb.com/sazzad1779)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 *"Building the future with AI, one model at a time"*
+
+**⭐ If you find my work interesting, consider giving my repositories a star!**
+
+![](https://github.com/sazzad1779-dev/sazzad1779-dev/blob/output/github-contribution-grid-snake.svg)
+
+</div>
