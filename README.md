@@ -38,29 +38,28 @@
 <td valign="top" width="33%">
 
 ### 🤖 AI/ML Technologies
-- **LLMs**: GPT, BERT, T5, LLaMA
-- **Frameworks**: PyTorch, TensorFlow, Hugging Face
-- **RAG Systems**: Vector DBs, Embeddings
-- **AI Agents**: LangChain, AutoGen
-- **Model Optimization**: Quantization, Pruning
+- **Frameworks**: PyTorch, TensorFlow, Transformers
+- **RAG Systems**: Vector DBs, Embeddings, Re-Ranker
+- **AI Agents**: LangChain,  Agno
+- **Model Optimization**: Quantization, Pruning, Finetuning
 
 </td>
 <td valign="top" width="33%">
 
 ### 🐍 Development Stack
 - **Languages**: Python, C/C++
-- **ML Libraries**: Scikit-learn, Pandas, NumPy
+- **ML Libraries**: Scikit-learn, Pandas, NumPy, Spacy
 - **Computer Vision**: OpenCV, PIL
 - **Data Viz**: Matplotlib, Seaborn, Plotly
-- **APIs**: FastAPI, Flask, REST
+- **APIs**: FastAPI
 
 </td>
 <td valign="top" width="34%">
 
 ### ☁️ Infrastructure & Tools
 - **MLOps**: Docker, MLflow, DVC
-- **Cloud**: AWS, GCP (AI/ML Services)
-- **Databases**: MySQL, PostgreSQL, Vector DBs
+- **Cloud**: AWS, GCP, Railway
+- **Databases**: SQL, Vector DBs
 - **Monitoring**: Ray, vLLM, TensorBoard
 - **Version Control**: Git, GitHub Actions
 
@@ -100,6 +99,9 @@
 ## 📚 Featured Blog Posts
 
 ### 🧠 LLM & AI Articles
+- [**World Model — pattern মুখস্থ করা থেকে দুনিয়া বোঝার পথে-**](https://medium.com/@sazzad1779/world-model-pattern-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A6%B8%E0%A7%8D%E0%A6%A5-%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE-%E0%A6%AC%E0%A7%8B%E0%A6%9D%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%A5%E0%A7%87-fca86d987944)
+- [**Django Request Lifecycle — একটি Request এর পুরো যাত্রা**](https://medium.com/@sazzad1779/django-request-lifecycle-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-request-%E0%A6%8F%E0%A6%B0-%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%8B-%E0%A6%AF%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE-2ff65f83e033)
+- [**Formula থেকে শুরু করে real example, parameter tuning, আর কখন BM25 ব্যবহার করবেন**](https://medium.com/@sazzad1779/bm25-search-engine-%E0%A6%AF%E0%A7%87%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87-%E0%A6%AC%E0%A7%8B%E0%A6%9D%E0%A7%87-%E0%A6%95%E0%A7%8B%E0%A6%A8-document-%E0%A6%AC%E0%A7%87%E0%A6%B6%E0%A6%BF-relevant-43ffb062a658)
 - 📖 [**LLM Inference for Production Applications - Part 1**](https://medium.com/@sazzad1779/all-about-llm-inference-for-production-grade-applications-part-1-d420c89c6ba8)
   > *Deep dive into optimizing LLM inference for production environments*
 
