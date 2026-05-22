@@ -26,7 +26,7 @@
 
 ### 📞 Let's Connect
 - 📧 **Email**: sazzad1779@gmail.com
-- 📱 **WhatsApp**: +880 1971-512153
+- 📱 **WhatsApp**: +880 1971-512153, +880 1609-690455
 - 📄 **Resume**: [View PDF](https://github.com/sazzad1779-dev/Portfoliov2/blob/main/public/files/sazzad's%20resume.pdf)
 
 ---
