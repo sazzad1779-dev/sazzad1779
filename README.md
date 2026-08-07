@@ -121,17 +121,6 @@
 
 ---
 
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sazzad1779-dev&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sazzad1779-dev&theme=tokyonight" alt="GitHub Streak" />
-</p>
-
-
 ## 📊 GitHub Statistics
 
 <p align="center">
